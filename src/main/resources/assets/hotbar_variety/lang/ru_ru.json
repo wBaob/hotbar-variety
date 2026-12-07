@@ -1,0 +1,13 @@
+{
+  "key.category.hotbar_variety.building": "Hotbar Variety",
+  "key.hotbar_variety.toggle": "Случайный выбор блоков",
+  "key.hotbar_variety.settings": "Настройки Hotbar Variety",
+  "message.hotbar_variety.on": "Случайный выбор блоков включён",
+  "message.hotbar_variety.off": "Случайный выбор блоков выключен",
+  "screen.hotbar_variety.title": "Hotbar Variety",
+  "screen.hotbar_variety.slots": "Нажмите на слот, чтобы исключить его",
+  "screen.hotbar_variety.weighted": "По размеру стака",
+  "screen.hotbar_variety.uniform": "Равные шансы",
+  "screen.hotbar_variety.sound_on": "Звук включён",
+  "screen.hotbar_variety.sound_off": "Звук выключен"
+}

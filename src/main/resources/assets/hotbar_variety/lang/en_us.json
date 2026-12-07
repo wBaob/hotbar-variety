@@ -1,0 +1,13 @@
+{
+  "key.category.hotbar_variety.building": "Hotbar Variety",
+  "key.hotbar_variety.toggle": "Toggle random blocks",
+  "key.hotbar_variety.settings": "Open Hotbar Variety settings",
+  "message.hotbar_variety.on": "Random blocks enabled",
+  "message.hotbar_variety.off": "Random blocks disabled",
+  "screen.hotbar_variety.title": "Hotbar Variety",
+  "screen.hotbar_variety.slots": "Click a hotbar slot to exclude it",
+  "screen.hotbar_variety.weighted": "By stack size",
+  "screen.hotbar_variety.uniform": "Equal chances",
+  "screen.hotbar_variety.sound_on": "Sound on",
+  "screen.hotbar_variety.sound_off": "Sound off"
+}

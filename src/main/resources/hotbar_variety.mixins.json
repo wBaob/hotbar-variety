@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "package": "io.github.wbaob.hotbarvariety.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["BlockItemMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

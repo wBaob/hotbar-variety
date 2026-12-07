@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "hotbar_variety",
+  "version": "${version}",
+  "name": "Hotbar Variety",
+  "description": "Pick a random building block from your hotbar after each successful placement.",
+  "authors": ["wBaob"],
+  "contact": {
+    "sources": "https://github.com/wBaob/hotbar-variety",
+    "issues": "https://github.com/wBaob/hotbar-variety/issues"
+  },
+  "environment": "client",
+  "entrypoints": {
+    "client": ["io.github.wbaob.hotbarvariety.HotbarVariety"]
+  },
+  "mixins": ["hotbar_variety.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "fabric-api": "*",
+    "minecraft": "26.2",
+    "java": ">=25"
+  }
+}
